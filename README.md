@@ -35,7 +35,11 @@ serialized in Turtle, RDF/XML, N-Triples and JSON-LD with WIDOCO docs and WebVOW
 Developer of a full-stack KG  platform (Django REST, Next.js) for digitizing
 Nepalese cultural heritage.
 
-
+### 🏢 GovSim: Governance Simulation Platform · [🌐 Live](https://govsim.cair-nepal.org)
+Evidence-informed platform for exploring how digital government decisions could affect citizens before they become policy. A CAIR-Nepal initiative.
+- Simulates **22 interventions** (such as digital literacy, connectivity, data protection and AI governance) and their projected effects on trust, service quality, satisfaction and usage.
+- Baseline from a **244-response citizen survey** on local e-governance in Nepal, using regression-based path models.
+- **Monte Carlo uncertainty**, sensitivity analysis, scenario comparison and multi-objective optimisation, with the evidence level shown for each assumption.
 
 
 ### More projects
