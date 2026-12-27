@@ -2,52 +2,18 @@
 
 Fourth-year **Computer Engineering** student at Pulchowk Campus (IOE), Nepal, and **Research Intern at [CAIR-Nepal](https://www.cair-nepal.org/teams/display-profile/niraj-karki)**.
 I work on **ontology engineering and knowledge graphs**, and on making them usable through
-**LLM-driven interfaces and agentic AI**, with a focus on cultural heritage and low-resource settings.
+**LLM-driven interfaces and agentic AI**, with a focus on cultural heritage, digital governance and low-resource settings.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niraj-karki-a516552b5/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nirajkarki416124@gmail.com)
 [![CAIR-Nepal](https://img.shields.io/badge/CAIR--Nepal-Profile-1f6feb?style=flat)](https://www.cair-nepal.org/teams/display-profile/niraj-karki)
 
-
+---
 
 ## 🔬 Research Interests
 
 Ontology design and alignment · Knowledge graph construction and validation · Context engineering for agentic AI ·
 Text-to-SPARQL and natural-language KG interfaces · Multimodal models for low-resource languages
-
----
-
-## 🚀 Featured Work
-
-### 🧩 [HeritageGraph Ontology](https://github.com/CAIRNepal/heritagegraphontology) · [📖 Docs](https://cairnepal.github.io/heritagegraphontology)
-Event-centric OWL ontology for Nepalese living heritage (sites, deities, rituals, festivals, Guthi institutions).
-Aligned with **CIDOC-CRM** and **PROV-O**, authored in **LinkML** with **SHACL** shapes and SPARQL competency questions;
-serialized in Turtle, RDF/XML, N-Triples and JSON-LD with WIDOCO docs and WebVOWL visualization.
-
-### 🗺️ [HeritageGraph Knowledge Graph](https://github.com/CAIRNepal/HeritageGraphDataset)
-- Built the Nepal side of an open cultural heritage KG of **4.4M triples** covering Nepal and Türkiye, developed with the CAIR-Nepal team.
-- Mapped **33K+ records (1.05M triples)** to the **HeritageGraph 2.0.0** ontology (CIDOC-CRM): manuscripts, monuments, museum objects, inscriptions, and living heritage such as the Kumari, guthis and festivals.
-- Integrated Heidelberg University's **DANAM** archive: **1,652 monuments, 5,098 events and 7,160 objects**, linked to **Getty AAT** and **GeoSPARQL** geometries.
-- Reproducible pipeline: harvesting → RDF mapping → SHACL validation → versioned releases, with a named graph and licence per source.
-
-
-### 🏛️ [HeritageGraph Platform](https://github.com/CAIRNepal/heritagegraph) · [🌐 Live](https://heritagegraph.cair-nepal.org)
-Developer of a full-stack KG  platform (Django REST, Next.js) for digitizing
-Nepalese cultural heritage.
-
-### 🏢 GovSim: Governance Simulation Platform · [🌐 Live](https://govsim.cair-nepal.org)
-Evidence-informed platform for exploring how digital government decisions could affect citizens before they become policy. A CAIR-Nepal initiative.
-- Simulates **22 interventions** (such as digital literacy, connectivity, data protection and AI governance) and their projected effects on trust, service quality, satisfaction and usage.
-- Baseline from a **244-response citizen survey** on local e-governance in Nepal, using regression-based path models.
-- **Monte Carlo uncertainty**, sensitivity analysis, scenario comparison and multi-objective optimisation, with the evidence level shown for each assumption.
-
-
-### More projects
-| Project | Description |
-|---|---|
-| [PhysicsVQA](https://github.com/fuseai-fellowship/Physics-Question-Answering) | Vision–language model (SigLIP2 + MLP projector + Gemma-3-1b-it, QLoRA) answering physics-diagram questions in Nepali, built for low-VRAM deployment |
-| [IOE-QGEN](https://github.com/nirajkark/IOE-QGEN) | RAG system generating exam-style questions grounded in departmental course material |
-| [FinancialResearcher](https://github.com/nirajkark/Multiangent_Financial_research) | Cooperating crewAI agents that decompose financial research tasks and synthesize insights |
 
 ---
 
@@ -68,13 +34,43 @@ Evidence-informed platform for exploring how digital government decisions could 
 
 ---
 
+## 🚀 Featured Work
+
+### 🧩 [HeritageGraph Ontology](https://github.com/CAIRNepal/heritagegraphontology) · [📖 Docs](https://cairnepal.github.io/heritagegraphontology)
+Event-centric OWL ontology for living heritage: Kumari tenures, Guthi duties, festivals, shared worship and sources that disagree.
+Builds on **CIDOC-CRM** and **PROV-O**, authored in **LinkML**, with **SHACL** shapes and SPARQL competency questions.
+
+### 🗺️ [HeritageGraph Knowledge Graph](https://github.com/CAIRNepal/HeritageGraphDataset)
+- Building the Nepal side of an open cultural heritage KG of **3.4M triples** covering Nepal and Türkiye, developed with the CAIR-Nepal team.
+- Mapping **33K+ new records (1.05M triples)** to the **HeritageGraph 2.0.0** ontology: manuscripts, monuments, museum objects, inscriptions, and living heritage such as the Kumari, Guthis and festivals.
+- Integrated Heidelberg University's **DANAM** archive: **1,652 monuments, 5,098 events and 7,160 objects**, linked to **Getty AAT** and **GeoSPARQL** geometries.
+- Pipeline: harvesting → RDF mapping → SHACL validation → versioned releases, with a named graph and licence per source.
+
+### 🏛️ [HeritageGraph Platform](https://github.com/CAIRNepal/heritagegraph) · [🌐 Live](https://heritagegraph.cair-nepal.org)
+Developer of a full-stack knowledge graph platform (Django REST, Next.js) for digitizing and exploring Nepal's cultural heritage.
+
+### 🏢 GovSim: Governance Simulation Platform · [🌐 Live](https://govsim.cair-nepal.org)
+Evidence-informed platform for exploring how digital government decisions could affect citizens before they become policy. A CAIR-Nepal initiative.
+- Simulates **22 interventions** (such as digital literacy, connectivity, data protection and AI governance) and their projected effects on trust, service quality, satisfaction and usage.
+- Baseline from a **244-response citizen survey** on local e-governance in Nepal, using regression-based path models.
+- **Monte Carlo uncertainty**, sensitivity analysis, scenario comparison and multi-objective optimisation, with the evidence level shown for each assumption.
+
+### More projects
+| Project | Description |
+|---|---|
+| [PhysicsVQA](https://github.com/fuseai-fellowship/Physics-Question-Answering) | Vision–language model (SigLIP2 + MLP projector + Gemma-3-1b-it, QLoRA) answering physics-diagram questions in Nepali, built for low-VRAM deployment |
+| [IOE-QGEN](https://github.com/nirajkark/IOE-QGEN) | RAG system generating exam-style questions grounded in departmental course material |
+| [FinancialResearcher](https://github.com/nirajkark/Multiangent_Financial_research) | Cooperating crewAI agents that decompose financial research tasks and synthesize insights |
+
+---
+
 ## 🛠️ Tech Stack
 
-**Semantic Web:** RDF · OWL · SPARQL · GeoSPARQL · SHACL · SKOS · JSON-LD / Turtle · Linked Open Data
-**Ontology Engineering:** LinkML · CIDOC-CRM · PROV-O · LUX / Linked Art · WIDOCO · WebVOWL
+**Semantic Web:** RDF · OWL · SPARQL · GeoSPARQL · SHACL · SKOS · JSON-LD
+**Ontology Engineering:** LinkML · CIDOC-CRM · PROV-O · Linked Art · WIDOCO
 **Graph Tools:** Oxigraph · Neo4j · rdflib · pySHACL
 **AI / ML:** PyTorch · Hugging Face · crewAI · RAG · QLoRA / PEFT · Vision–language models
-**Web:** Django · Next.js · React · REST APIs · Streamlit
+**Web:** Django · Next.js · React · REST APIs
 **Languages & Tools:** Python · C/C++ · JavaScript · SQL · Git · Linux · Docker
 
 ---
