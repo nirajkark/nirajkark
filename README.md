@@ -24,10 +24,11 @@ Event-centric OWL ontology for Nepalese living heritage (sites, deities, rituals
 Aligned with **CIDOC-CRM** and **PROV-O**, authored in **LinkML** with **SHACL** shapes and SPARQL competency questions;
 serialized in Turtle, RDF/XML, N-Triples and JSON-LD with WIDOCO docs and WebVOWL visualization.
 
-### 🗺️ [HeritageGraph-Nepal Knowledge Graph](https://github.com/CAIRNepal/HeritageGraphDataset)
-- Integrated Heidelberg University's **DANAM** monument archive into a **225K-triple** KG of
-  **1,652 monuments, 5,098 events and 7,160 objects**, linked to **Getty AAT** and **GeoSPARQL** geometries.
-- Reproducible pipeline: scraping → staging → RDF → SHACL validation → versioned release.
+### 🗺️ [HeritageGraph Knowledge Graph](https://github.com/CAIRNepal/HeritageGraphDataset)
+- Built the Nepal side of an open cultural heritage KG of **4.4M triples** covering Nepal and Türkiye, developed with the CAIR-Nepal team.
+- Mapped **33K+ records (1.05M triples)** to the **HeritageGraph 2.0.0** ontology (CIDOC-CRM): manuscripts, monuments, museum objects, inscriptions, and living heritage such as the Kumari, guthis and festivals.
+- Integrated Heidelberg University's **DANAM** archive: **1,652 monuments, 5,098 events and 7,160 objects**, linked to **Getty AAT** and **GeoSPARQL** geometries.
+- Reproducible pipeline: harvesting → RDF mapping → SHACL validation → versioned releases, with a named graph and licence per source.
 
 
 ### 🏛️ [HeritageGraph Platform](https://github.com/CAIRNepal/heritagegraph) · [🌐 Live](https://heritagegraph.cair-nepal.org)
